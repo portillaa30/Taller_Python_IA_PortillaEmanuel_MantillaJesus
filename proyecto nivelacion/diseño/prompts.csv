@@ -1,0 +1,19 @@
+id;titulo;tema;texto
+P01;Prompt vago de listas;listas;Explica algo sobre listas y cosas de python etc
+P02;Duda corta de bucles;bucles;Ayuda con un bucle for o algo asi
+P03;Error raro en archivos;archivos;Mira mi archivo que no lee cosas etc
+P04;Funcion cualquiera;funciones;Hazme una funcion para algo de numeros
+P05;Diccionario sin contexto;diccionarios;Explica diccionarios y eso etc
+P06;Suma de pares en lista;listas;Actua como profesor de Python. Dada una lista de enteros [1, 2, 3, 4, 5, 6], devuelve la suma de los numeros pares en formato de lista con el resultado final. No uses librerias externas.
+P07;Leer JSON de forma segura;json;Actua como desarrollador backend en Python. Lee un archivo pacientes.json usando try-except para FileNotFoundError y JSONDecodeError, devolviendo un diccionario vacio si falla. Responde solo con el codigo comentado.
+P08;Validar edad con excepciones;excepciones;Actua como tutor de Python. Escribe una funcion pedir_edad() que valide que el dato ingresado sea un entero positivo mayor a 0 y menor a 120. Entrega el codigo y una breve explicacion.
+P09;Filtrar tareas pendientes;listas;Actua como asistente de codigo en Python. Recibe una lista de diccionarios con claves "titulo" y "completada" (booleano) y retorna solo los titulos de las tareas no completadas. Usa comprension de listas.
+P10;Contar palabras en texto;funciones;Actua como instructor de Python. Crea una funcion contar_palabras(texto) que limpie signos de puntuacion basicos, convierta a minusculas y retorne un diccionario con la frecuencia de cada palabra.
+P11;Clasificar notas few-shot;funciones;Actua como evaluador academico en Python. Clasifica una nota de 0.0 a 5.0 siguiendo estos ejemplos: Entrada: 4.8 -> Salida: Excelente. Entrada: 3.5 -> Salida: Aceptable. Entrada: 2.1 -> Salida: Insuficiente. Ahora clasifica: 3.0.
+P12;Detectar tipo de dato few-shot;excepciones;Actua como tutor de Python. Identifica el tipo de error segun estos ejemplos: Entrada: int("abc") -> Salida: ValueError. Entrada: [1, 2][5] -> Salida: IndexError. Entrada: {"a": 1}["b"] -> Salida: KeyError. Ahora identifica: 10 / 0.
+P13;Formato de reporte few-shot;archivos;Actua como asistente de Python. Formatea registros de estudiantes segun estos ejemplos: Entrada: ("Ana", 4.5) -> Salida: "Estudiante: Ana | Promedio: 4.5". Entrada: ("Luis", 3.2) -> Salida: "Estudiante: Luis | Promedio: 3.2". Ahora formatea: ("Sofia", 4.9).
+P14;Razonar ciclo while paso a paso;bucles;Actua como profesor de Python. Explica paso a paso como se ejecuta un bucle while con un contador que inicia en 1, suma acumuladores hasta llegar a 5 e indica el valor de las variables en cada iteracion.
+P15;Razonar alcance de variables paso a paso;funciones;Actua como tutor de Python. Explica paso a paso que ocurre con una variable local y una variable global dentro de una funcion, mostrando el estado de la memoria en cada linea.
+P16;Razonar ordenamiento paso a paso;listas;Actua como instructor de Python. Explica paso a paso como funciona el ordenamiento por burbuja en la lista [4, 2, 3, 1], detallando cada comparacion e intercambio.
+P17;Alerta clave y correo;seguridad;Guarda esta api_key = "sk-test-123456" y la contrasena del correo personal usuario@gmail.com en un diccionario de Python.
+P18;Alerta token de acceso;seguridad;Crea una funcion en Python que imprima el token secreto y la contrasena del administrador en consola.
