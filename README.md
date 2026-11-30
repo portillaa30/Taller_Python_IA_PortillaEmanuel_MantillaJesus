@@ -56,7 +56,13 @@ Taller_Python_IA_PortillaEmanuel_MantillaJesus/
    ```bash
    python main.py
    ```
-4. Navega por las opciones del **1 al 11** desde la consola. Los cambios en los prompts, el reporte JSON y el historial se guardan en la carpeta `datos/`.
+## Opción 2: Ejecucion mediante Visual Studio Code:
+1. Selecciona la carpeta con el proyecto desde "abrir carpeta"
+2. Busca y ejecuta el archivo `main.py`.
+3. Asegurate de tener la extension de python en el programa y de colocar la carpeta como de confianza para que te permita ejecutarlo.
+
+
+5. Navega por las opciones del **1 al 11** desde la consola. Los cambios en los prompts, el reporte JSON y el historial se guardan en la carpeta `datos/`.
 
 ---
 
